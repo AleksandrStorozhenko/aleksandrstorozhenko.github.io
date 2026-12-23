@@ -48,7 +48,7 @@
        background: var(--surface);
        color: var(--text);
        font-family: var(--font-sans);
-       font-size: 15px;
+       font-size: 1rem;
        line-height: 1.48;
        font-weight: 400;
        -webkit-font-smoothing: antialiased;
@@ -57,10 +57,10 @@
      }
 
      .container{
-       width: 765px;
-       max-width: calc(100% - 44px);
+       width: 50rem;
+       max-width: calc(100% - 2.75rem);
        margin: 0 auto;
-       padding: 40px 0 56px 0;
+       padding: 1.125rem 0;
      }
 
      .top{
@@ -69,15 +69,15 @@
 
      h1{
        margin: 0;
-       font-size: 31px;
+       font-size: 2rem;
        line-height: 1.16;
        font-weight: 500;
        letter-spacing: -0.028em;
      }
 
      h2{
-       margin: 32px 0 0 0;
-       font-size: 22px;
+       margin: 0;
+       font-size: 1.4375rem;
        line-height: 1.2;
        font-weight: 500;
        letter-spacing: -0.018em;
@@ -86,11 +86,11 @@
      hr{
        border: 0;
        border-top: 1px solid var(--rule);
-       margin: 13px 0 21px 0;
+       margin: 0.8125rem 0 1.3125rem 0;
      }
 
      p{
-       margin: 0 0 14px 0;
+       margin: 0 0 0.875rem 0;
      }
 
      a:link,
@@ -103,25 +103,30 @@
      a:hover{
        color: var(--link-hover);
        text-decoration: underline;
-       text-decoration-thickness: 2px;
-       text-underline-offset: 2px;
+       text-decoration-thickness: 0.125rem;
+       text-underline-offset: 0.125rem;
      }
 
      a:focus-visible{
        color: var(--accent-strong);
-       outline: 2px solid rgba(29, 78, 216, 0.55);
-       outline-offset: 3px;
+       outline: 0.125rem solid rgba(29, 78, 216, 0.55);
+       outline-offset: 0.1875rem;
        text-decoration: underline;
-       text-decoration-thickness: 2px;
-       text-underline-offset: 2px;
+       text-decoration-thickness: 0.125rem;
+       text-underline-offset: 0.125rem;
      }
 
      .intro{
-       max-width: 755px;
+       max-width: 47.1875rem;
+     }
+
+     .intro a,
+     .cv-link{
+       white-space: nowrap;
      }
 
      .intro p{
-       margin-bottom: 12px;
+       margin-bottom: 0.75rem;
      }
 
      .intro p:last-child{
@@ -130,45 +135,53 @@
 
      .bio{
        display: grid;
-       grid-template-columns: minmax(0, 1fr) 175px;
-       column-gap: 34px;
+       grid-template-columns: minmax(0, 1fr) 10.75rem;
+       column-gap: 2.125rem;
        align-items: start;
      }
 
      .portrait{
        display: block;
-       width: 145px;
+       width: 9.5rem;
        justify-self: end;
        aspect-ratio: 1 / 1;
        object-fit: cover;
        object-position: 50% 43%;
-       border-radius: 12px;
-       margin-top: 3px;
+       border-radius: 0.75rem;
+       margin-top: 0.1875rem;
      }
 
      .nav{
-       margin-top: 16px;
+       margin-top: 1rem;
        margin-bottom: 0;
      }
 
      .nav a{
-       margin-right: 10px;
+       margin-right: 0.625rem;
      }
 
      .sep{
        color: var(--muted);
-       margin: 0 8px;
+       margin: 0 0.5rem;
      }
 
      .section{
-       margin-top: 32px;
+       margin-top: clamp(2rem, 7vh - 2rem, 2.25rem);
+     }
+
+     .publications-heading{
+       display: flex;
+       align-items: baseline;
+       justify-content: space-between;
+       flex-wrap: wrap;
+       gap: 0.375rem 1rem;
      }
 
      .authors-note{
-       margin: 0 0 14px 0;
-       color: var(--muted);
-       font-size: 14px;
+       margin: 0;
+       font-size: 0.875rem;
        font-style: italic;
+       color: var(--muted);
      }
 
      ul.publications{
@@ -177,28 +190,27 @@
        margin: 0;
      }
 
-     ul.publications li{
-       margin: 0 0 22px 0;
+     ul.publications li + li{
+       margin-top: 1.375rem;
      }
 
      .paper-title{
-       font-size: 15px;
        line-height: 1.45;
-       margin-bottom: 4px;
+       margin-bottom: 0.25rem;
      }
 
-     .authors,
-     .venue{
-       font-size: 14px;
+     .paper-details{
+       font-size: 0.9375rem;
        line-height: 1.45;
      }
 
      .authors{
-       color: var(--text);
+       color: var(--muted);
      }
 
      .authors a:link,
      .authors a:visited{
+       white-space: nowrap;
        color: inherit;
        text-decoration: none;
      }
@@ -209,7 +221,7 @@
        text-decoration: underline;
        text-decoration-thickness: 1px;
        text-decoration-color: #94a3b8;
-       text-underline-offset: 2px;
+       text-underline-offset: 0.125rem;
      }
 
      .authors a:focus-visible{
@@ -217,26 +229,21 @@
      }
 
      .venue{
-       margin-top: 3px;
+       font-weight: 500;
      }
 
-     .venue strong{
-       font-weight: 600;
-     }
-
-     .venue-detail{
-       color: var(--muted);
-       font-style: italic;
+     .authors + .venue{
+       margin-left: 0.55em;
      }
 
      .teaching-section{
-       font-size: 14px;
+       font-size: 0.9375rem;
        line-height: 1.42;
      }
 
      .teaching-role{
-       margin: 0 0 10px 0;
-       font-size: 15px;
+       margin: 0 0 0.625rem 0;
+       font-size: 1rem;
        color: var(--text);
      }
 
@@ -246,11 +253,15 @@
        margin: 0;
      }
 
+     .contact-list,
      ul.teaching-list li{
        display: grid;
-       grid-template-columns: 92px minmax(0, 1fr);
-       column-gap: 18px;
-       margin: 6px 0;
+       grid-template-columns: 5.75rem minmax(0, 1fr);
+       column-gap: 1.125rem;
+     }
+
+     ul.teaching-list li{
+       margin: 0.375rem 0;
      }
 
      .teaching-term{
@@ -277,32 +288,43 @@
        color: inherit;
        text-decoration: underline;
        text-decoration-thickness: 1px;
-       text-underline-offset: 2px;
+       text-underline-offset: 0.125rem;
      }
 
      .contact{
-       font-size: 15px;
+       font-size: 1rem;
        line-height: 1.45;
        margin-bottom: 0;
      }
 
      .contact hr{
-       margin: 11px 0 15px 0;
+       margin: 0.6875rem 0 0.9375rem 0;
      }
 
-     .contact p{
-       margin-bottom: 0;
+     .contact-list{
+       row-gap: 0.2rem;
+       margin: 0;
      }
 
-     .contact-label{
+     .contact-list dt{
        color: var(--muted);
+     }
+
+     .contact-list dd{
+       margin: 0;
+       overflow-wrap: anywhere;
+     }
+
+     /* Scale from 92.5% at 1512px to full size at 1728px. */
+     @media screen and (min-width: 701px) and (max-width: 1727px){
+       html{
+         font-size: clamp(92.5%, 40% + 100vw / 180, 100%);
+       }
      }
 
      @media (max-width: 700px){
        body{
          display: block;
-         font-size: 15px;
-         line-height: 1.48;
        }
 
        .container{
@@ -330,7 +352,6 @@
        }
 
        h2{
-         margin-top: 31px;
          font-size: 22px;
        }
 
@@ -365,14 +386,13 @@
        }
 
        .paper-title{
-         font-size: 15px;
+         text-wrap: balance;
        }
 
-       .authors,
-       .venue,
-       .authors-note,
-       .teaching-section{
-         font-size: 14px;
+       .paper-details .venue{
+         display: block;
+         margin-left: 0;
+         text-wrap: balance;
        }
 
        ul.teaching-list li{
@@ -383,6 +403,21 @@
        .teaching-term{
          display: block;
          margin-bottom: 1px;
+       }
+
+       .contact-list{
+         grid-template-columns: max-content minmax(0, 1fr);
+         column-gap: 0.75rem;
+       }
+     }
+
+     @media (max-width: 380px){
+       .contact-list{
+         grid-template-columns: 1fr;
+       }
+
+       .contact-list dd + dt{
+         margin-top: 0.375rem;
        }
      }
    </style>
@@ -406,7 +441,7 @@
              Before Princeton, I earned a B.Sc. in Mathematics and Computer Science from École Polytechnique. I was also an
              SSRF research fellow at ETH Zürich, where I worked with
              <a href="https://www.dsteurer.org/" target="_blank" rel="noopener noreferrer">David Steurer</a>.
-             My CV is available <a href="https://aleksandrstorozhenko.github.io/CV.pdf" target="_blank" rel="noopener noreferrer">here</a>.
+             <span class="cv-link">Here is <a href="https://aleksandrstorozhenko.github.io/CV.pdf" target="_blank" rel="noopener noreferrer">my CV</a>.</span>
            </p>
          </div>
 
@@ -415,32 +450,38 @@
      </section>
 
      <section class="section" id="publications">
-       <h2>Publications and Preprints</h2>
+       <div class="publications-heading">
+         <h2>Publications and Preprints</h2>
+         <p class="authors-note">Authors listed alphabetically.</p>
+       </div>
        <hr>
-       <p class="authors-note">Authors listed alphabetically.</p>
 
        <ul class="publications">
          <li>
            <div class="paper-title">
              <a href="https://arxiv.org/abs/2609.30105" target="_blank" rel="noopener noreferrer">On the SoS Certifiability of Log-Concave Distributions</a>
            </div>
-           <div class="venue">Preprint, 2026.</div>
+           <div class="paper-details"><span class="venue">Preprint, 2026</span></div>
          </li>
          
          <li>
            <div class="paper-title">
              <a href="https://proceedings.mlr.press/v336/ding26b.html" target="_blank" rel="noopener noreferrer">Rate-optimal Community Detection near the KS Threshold via Node-robust Algorithms</a>
            </div>
-           <div class="authors">with <a href="https://jingqiuding.github.io/" target="_blank" rel="noopener noreferrer">Jingqiu Ding</a>, <a href="https://huayiding.github.io/" target="_blank" rel="noopener noreferrer">Yiding Hua</a>, <a href="https://inf.ethz.ch/people/people-atoz/person-detail.MzMzNzI3.TGlzdC8zMDQsLTIxNDE4MTU0NjA=.html" target="_blank" rel="noopener noreferrer">Kasper Lindberg</a>, and <a href="https://www.dsteurer.org/" target="_blank" rel="noopener noreferrer">David Steurer</a>.</div>
-           <div class="venue"><strong>COLT 2026</strong> <span class="venue-detail">(Proceedings of the 39th Annual Conference on Learning Theory)</span>.</div>
+           <div class="paper-details">
+             <span class="authors">with <a href="https://jingqiuding.github.io/" target="_blank" rel="noopener noreferrer">Jingqiu Ding</a>, <a href="https://huayiding.github.io/" target="_blank" rel="noopener noreferrer">Yiding Hua</a>, <a href="https://inf.ethz.ch/people/people-atoz/person-detail.MzMzNzI3.TGlzdC8zMDQsLTIxNDE4MTU0NjA=.html" target="_blank" rel="noopener noreferrer">Kasper Lindberg</a>, and <a href="https://www.dsteurer.org/" target="_blank" rel="noopener noreferrer">David Steurer</a></span>
+             <span class="venue" title="Proceedings of the 39th Annual Conference on Learning Theory">COLT&nbsp;2026</span>
+           </div>
          </li>
 
          <li>
            <div class="paper-title">
              <a href="https://doi.org/10.48550/arXiv.2409.20341" target="_blank" rel="noopener noreferrer">Conway’s Cosmological Theorem and Automata Theory</a>
            </div>
-           <div class="authors">with <a href="https://mathexp.eu/lairez/" target="_blank" rel="noopener noreferrer">Pierre Lairez</a>.</div>
-           <div class="venue"><strong>The American Mathematical Monthly</strong>, Vol. 132, No. 9, 2025.</div>
+           <div class="paper-details">
+             <span class="authors">with <a href="https://mathexp.eu/lairez/" target="_blank" rel="noopener noreferrer">Pierre Lairez</a></span>
+             <span class="venue" title="The American Mathematical Monthly, Vol. 132, No. 9, 2025">The American Mathematical Monthly,&nbsp;2025</span>
+           </div>
          </li>
        </ul>
      </section>
@@ -457,36 +498,28 @@
            <li>
              <span class="teaching-term">Spring 2027</span>
              <span class="teaching-course">
-               <span class="teaching-course-code">
-                 <a href="https://registrar.princeton.edu/course-offerings/course-details?courseid=012095&amp;term=1274" target="_blank" rel="noopener noreferrer">COS 445</a>
-               </span>: Economics and Computing
+               <span class="teaching-course-code"><a href="https://registrar.princeton.edu/course-offerings/course-details?courseid=012095&amp;term=1274" target="_blank" rel="noopener noreferrer">COS 445</a></span>: Economics and Computing
              </span>
            </li>
           
            <li>
              <span class="teaching-term">Fall 2026</span>
              <span class="teaching-course">
-               <span class="teaching-course-code">
-                 <a href="https://www.cs.princeton.edu/courses/archive/fall26/cos330/index.html" target="_blank" rel="noopener noreferrer">COS 330</a>
-               </span>: Great Ideas in Theoretical Computer Science
+               <span class="teaching-course-code"><a href="https://www.cs.princeton.edu/courses/archive/fall26/cos330/index.html" target="_blank" rel="noopener noreferrer">COS 330</a></span>: Great Ideas in Theoretical Computer Science
              </span>
            </li>
 
            <li>
              <span class="teaching-term">Spring 2026</span>
              <span class="teaching-course">
-               <span class="teaching-course-code">
-                 <a href="https://princeton-cos324.github.io/" target="_blank" rel="noopener noreferrer">COS 324</a>
-               </span>: Introduction to Machine Learning
+               <span class="teaching-course-code"><a href="https://princeton-cos324.github.io/" target="_blank" rel="noopener noreferrer">COS 324</a></span>: Introduction to Machine Learning
              </span>
            </li>
 
            <li>
              <span class="teaching-term">Fall 2025</span>
              <span class="teaching-course">
-               <span class="teaching-course-code">
-                 <a href="https://www.cs.princeton.edu/courses/archive/fall25/cos240/" target="_blank" rel="noopener noreferrer">COS 240</a>
-               </span>: Reasoning about Computation
+               <span class="teaching-course-code"><a href="https://www.cs.princeton.edu/courses/archive/fall25/cos240/" target="_blank" rel="noopener noreferrer">COS 240</a></span>: Reasoning about Computation
              </span>
            </li>
          </ul>
@@ -497,11 +530,14 @@
        <h2>Contact</h2>
        <hr>
 
-       <p>
-         <span class="contact-label">Email:</span> as7649 [at] princeton [dot] edu<br>
-         <span class="contact-label">Profiles:</span>
-         <a href="https://scholar.google.com/citations?user=h1AqfucAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a><span class="sep">/</span><a href="https://dblp.org/pid/388/2671.html" target="_blank" rel="noopener noreferrer">DBLP</a>
-       </p>
+       <dl class="contact-list">
+         <dt>Email:</dt>
+         <dd><a href="mailto:astorozhenko@princeton.edu">astorozhenko@princeton.edu</a></dd>
+         <dt>Profiles:</dt>
+         <dd>
+           <a href="https://scholar.google.com/citations?user=h1AqfucAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a><span class="sep" aria-hidden="true">/</span><a href="https://dblp.org/pid/388/2671.html" target="_blank" rel="noopener noreferrer">DBLP</a>
+         </dd>
+       </dl>
      </section>
    </main>
  </body>
